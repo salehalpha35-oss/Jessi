@@ -831,4 +831,18 @@
     <string name="support_development_donate">Haz una donación para apoyar el desarrollo</string>
     <string name="support_development_star">Marcar como favorito en GitHub</string>
     <string name="later">Más tarde</string>
+    <string name="lyrics_word_sync">Sincronizar las letras</string>
+    <string name="enable_unison_lyrics">Activar Unison Lyrics</string>
+    <string name="paxsenix_status_operational">Operativo</string>
+    <string name="paxsenix_status_degraded">Deteriorado</string>
+    <string name="paxsenix_status_down">Abajo</string>
+    <string name="paxsenix_stats_failed">Error al cargar las estadísticas de la API</string>
+    <string name="visit_website">Visita la página web</string>
+    <string name="recent_requests">Solicitudes recientes</string>
+    <string name="display">Pantalla</string>
+    <string name="romanization">Romanización</string>
+    <string name="saved_accounts">Cuentas guardadas</string>
+    <string name="save_current_account">Guardar cuenta actual</string>
+    <string name="no_saved_accounts">Aún no hay cuentas guardadas</string>
+    <string name="remove_account">Eliminar cuenta</string>
 </resources>
