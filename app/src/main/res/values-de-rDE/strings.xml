@@ -8,7 +8,7 @@
     <string name="playlists">Wiedergabelisten</string>
     <!-- Top bar -->
     <plurals name="n_selected">
-        <item quantity="one"/>
+        <item quantity="one">%d ausgewählt</item>
         <item quantity="other">%d ausgewählt</item>
     </plurals>
     <!-- Home -->
@@ -331,7 +331,7 @@
     <string name="contrast">Kontrast</string>
     <string name="brightness">Helligkeit</string>
     <string name="new_library_design">Neues Bibliotheksdesign</string>
-    <string name="new_library_design_description">Aktivieren Sie das neue Bibliotheksdesign (möglicherweise instabil).</string>
+    <string name="new_library_design_description">Aktivieren Sie das neue Bibliotheksdesign (möglicherweise instabil)</string>
     <string name="show_button1_description">Schalten Sie die Sichtbarkeit von Schaltfläche 1 in Discord Rich Presence um</string>
     <string name="show_button2_description">Schalten Sie die Sichtbarkeit von Schaltfläche 2 in Discord Rich Presence um</string>
     <string name="discord_activity_type">Aktivitätstyp</string>
@@ -399,7 +399,7 @@
     <string name="enter_symbol">Symbol eingeben</string>
     <string name="equalizer">Equalizer</string>
     <string name="storage">Speicher</string>
-    <string name="cache">Cache</string>
+    <string name="cache">Zwischenspeicher</string>
     <string name="image_cache">Bildcache</string>
     <string name="song_cache">Song-Cache</string>
     <string name="max_cache_size">Maximale Cachegröße</string>
@@ -485,7 +485,7 @@
     <string name="select_language">Wählen Sie Sprache aus</string>
     <string name="close_dialog">Schließen</string>
     <string name="select_dialog">Wählen</string>
-    <string name="support_github">Star ArchiveTune!</string>
+    <string name="support_github">Gebe ArchiveTune einen Stern!</string>
     <!-- Update dialog -->
     <string name="new_update_available">Neues Update verfügbar</string>
     <string name="release_notes_unavailable">Versionshinweise sind nicht verfügbar</string>
@@ -539,7 +539,7 @@
     <string name="content_length_label">Inhaltslänge</string>
     <string name="unknown_content_length">Unbekannte Inhaltslänge</string>
     <string name="format_label">Format</string>
-    <string name="loading_format">Format wird geladen...</string>
+    <string name="loading_format">Format wird geladen…</string>
     <string name="buffer_health_label">Pufferzustand</string>
     <string name="playback_speed_label">Wiedergabegeschwindigkeit</string>
     <string name="state_label">Status</string>
@@ -587,4 +587,18 @@
     <string name="top_results">Top-Ergebnisse</string>
     <string name="pin_to_speed_dial">An Schnellwahl anheften</string>
     <string name="remove_from_speed_dial">Aus der Schnellwahl entfernen</string>
+    <string name="internet_warning_doh">DNS über HTTPS funktioniert nur, wenn dein Land YouTube blockiert. Sollte YouTube aktiv deine Region blockieren, nutze bitte einen Proxy oder VPN.</string>
+    <string name="internet_warning_proxy">Bitte nutze nur Proxies, bei denen du sicher bist, dass sie sicher sind. Kostenlose Proxies sind bequem, aber nicht immer sicher. Sei also vorsichtig. Du wurdest gewarnt, wir sind nicht für deine Sicherheit verantwortlich.</string>
+    <string name="dns_over_https">DNS über HTTPS</string>
+    <string name="dns_over_https_desc">Nutze DNS über HTTPS (DOH) um Hostnamen aufzulösen</string>
+    <string name="dns_provider">DNS-Anbieter</string>
+    <string name="integrations">Integrationen</string>
+    <string name="internal_subcategory_settings">Interne- und Unterkategorieeinstellungen</string>
+    <string name="search_try_different">Versuch einen anderen Suchbegriff</string>
+    <string name="removed_n_songs_from_queue">%d Lieder aus der Warteschlange entfernt</string>
+    <string name="sort_by_most_played">Meistgespielt</string>
+    <string name="sort_order_ascending">Aufsteigend</string>
+    <string name="sort_order_descending">Absteigend</string>
+    <string name="no_matching_playlists">Keine übereinstimmende Playlist</string>
+    <string name="disable_animations">Animationen deaktivieren</string>
 </resources>
