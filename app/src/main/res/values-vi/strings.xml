@@ -871,4 +871,18 @@ ArchiveTune sẽ chỉ trích xuất token của bạn, và mọi thứ khác đ
     <string name="support_development_donate">Quyên góp để hỗ trợ phát triển</string>
     <string name="support_development_star">Sao trên GitHub</string>
     <string name="later">Để sau</string>
+    <string name="lyrics_word_sync">Đồng bộ từ</string>
+    <string name="enable_unison_lyrics">Bật lời bài hát Unison</string>
+    <string name="paxsenix_status_operational">Vận hành</string>
+    <string name="paxsenix_status_degraded">Bị xuống cấp</string>
+    <string name="paxsenix_status_down">Xuống</string>
+    <string name="paxsenix_stats_failed">Không thể tải số liệu thống kê API</string>
+    <string name="visit_website">Truy cập trang web</string>
+    <string name="recent_requests">Các yêu cầu gần đây</string>
+    <string name="display">Hiển thị</string>
+    <string name="romanization">La Mã hóa</string>
+    <string name="saved_accounts">Tài khoản đã lưu</string>
+    <string name="save_current_account">Lưu tài khoản hiện tại</string>
+    <string name="no_saved_accounts">Chưa có tài khoản nào được lưu</string>
+    <string name="remove_account">Xóa tài khoản</string>
 </resources>
