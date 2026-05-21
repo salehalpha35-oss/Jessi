@@ -368,7 +368,7 @@
     <string name="settings_developer_options_subtitle">Экспериментальные функции и отладка</string>
     <string name="settings_lyrics_subtitle">Поставщики текстов песен, предзагрузка и перевод</string>
     <string name="settings_content_subtitle">Рекомендации по умолчанию по стране и языку</string>
-    <string name="day_thu">Вторник</string>
+    <string name="day_thu">Четверг</string>
     <string name="day_fri">Пятница</string>
     <string name="day_sat">Субота</string>
     <string name="backup_options_title">Что скопировать?</string>
@@ -381,7 +381,7 @@
     <string name="backup_category_account_desc">Реквизиты для входа YouTube, Last.fm, Discord и прокси</string>
     <string name="login_success">Вход прошел успешно</string>
     <string name="ai_integration">Интеграция ИИ</string>
-    <string name="ai_integration_desc">Настроить ИИ перевод и персональная автоматизация для пользователя</string>
+    <string name="ai_integration_desc">Настроить ИИ перевод и персональная автоматизация для пользователя.</string>
     <string name="ai_provider_settings">Поставщик</string>
     <string name="ai_provider">Поставщик ИИ</string>
     <string name="ai_provider_desc">Выберите сервис ИИ.</string>
@@ -423,7 +423,7 @@
     <string name="stats_listening_by_day">Слушают в этот день</string>
     <string name="stats_listening_by_hour">Слушают в этот час</string>
     <string name="stats_peak_hour">Самый активный: %s</string>
-    <string name="day_sun">Солнце</string>
+    <string name="day_sun">Воскресенье</string>
     <string name="day_mon">Понедельник</string>
     <string name="day_tue">Вторник</string>
     <string name="day_wed">Среда</string>
