@@ -387,14 +387,14 @@
     <string name="proxy_type">Тип прокси</string>
     <string name="restart_to_take_effect">Перезапустите приложение для применения</string>
     <string name="enable_betterlyrics">Включить BetterLyrics</string>
-    <string name="enable_simpmusic_lyrics">Включить SimpMusic lyrics</string>
+    <string name="enable_simpmusic_lyrics">Включить тексты SimpMusic</string>
     <string name="player_and_audio">Плеер и аудио</string>
     <string name="audio_quality">Качество аудио</string>
     <string name="audio_quality_auto">Авто</string>
     <string name="audio_quality_high">Высокое</string>
     <string name="audio_quality_low">Низкое</string>
     <string name="network_metered_title">Ограничивать использование данных</string>
-    <string name="network_metered_description">При включении, приложение будет экономить трафик, выбирая низкое качество в мобильных сетях</string>
+    <string name="network_metered_description">Когда включено, приложение экономит трафик, выбирая низкое качество в мобильных сетях</string>
     <string name="queue">Очередь</string>
     <string name="persistent_queue">Сохранение очереди</string>
     <string name="persistent_queue_desc">Восстанавливать последнюю очередь при запуске</string>
@@ -828,8 +828,8 @@
     <string name="aod_mode_exit">Выйти из AOD</string>
     <string name="lyrics_word_sync">Синхронизация слов</string>
     <string name="error_malformed_stream">Ошибка источника</string>
-    <string name="enable_unison_lyrics">Включить текста Unison</string>
-    <string name="enable_paxsenix_lyrics">Включить текста Paxsenix</string>
+    <string name="enable_unison_lyrics">Включить тексты Unison</string>
+    <string name="enable_paxsenix_lyrics">Включить тексты Paxsenix</string>
     <string name="clear_lyrics_cache">Очистить кэш текстов</string>
     <string name="clear_lyrics_cache_confirm">Вы уверены что хотите очистить весь кэш текстов?</string>
     <string name="paxsenix_stats">Статистика API Paxsenix</string>
