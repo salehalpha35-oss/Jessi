@@ -118,7 +118,7 @@
     <string name="show_top_playlist">Показывать плейлист «Топ»</string>
     <string name="show_cached_playlist">Показывать плейлист «Кешированные»</string>
     <string name="google">Google</string>
-    <string name="discord">Discord</string>
+    <string name="discord">discord</string>
     <string name="advanced_login">Войти с помощью токена</string>
     <string name="token_hidden">Нажмите, чтобы показать токен</string>
     <string name="token_shown">Нажмите ещё раз, чтобы скопировать или изменить</string>
@@ -149,7 +149,7 @@
     </plurals>
     <string name="crop_thumbnail_to_square">Обрезать миниатюры до соотношения 1:1</string>
     <string name="crop_thumbnail_to_square_desc">Отображать миниатюры YouTube в квадратном формате вместо 16:9</string>
-    <string name="player_design_v5">Маленький</string>
+    <string name="player_design_v5">Мелкий</string>
     <string name="min_playback_duration_title">Минимальная продолжительность воспроизведения</string>
     <string name="min_playback_duration_description">Минимальная длительность для учета прослушивания</string>
     <string name="percentage_format">%d%%</string>
@@ -317,7 +317,7 @@
     <string name="local_songs_scan_folders_empty">Пока что нет исключённых папок.</string>
     <string name="local_songs_scan_folders_add">Добавить папку</string>
     <string name="local_songs_scan_folders_dialog_title">Исключить папку</string>
-    <string name="local_songs_scan_folders_dialog_placeholder">Music/Ringtones</string>
+    <string name="local_songs_scan_folders_dialog_placeholder">Музыка/Рингтоны</string>
     <string name="local_songs_no_matches_title">Нет подходящих локальных песен</string>
     <string name="local_songs_no_matches_desc">Попробуйте другое название песни, исполнителя или альбома.</string>
     <string name="sort_by_album">Альбом</string>
