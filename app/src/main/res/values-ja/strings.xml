@@ -2,7 +2,7 @@
 <!-- Upstream InnerTune strings --><!-- Do not add new features here --><!-- Try to re-use strings here, but be careful on its usage e.g. verb vs noun --><!-- "InnerTune" is replaced with "ArchiveTune" --><!-- Translators: Do not modify this file for translations, use InnerTune's Weblate instead. --><resources>
     <!-- Bottom navigation -->
     <string name="home">ホーム</string>
-    <string name="songs">歌</string>
+    <string name="songs">曲</string>
     <string name="artists">アーティスト</string>
     <string name="albums">アルバム</string>
     <string name="playlists">プレイリスト</string>
@@ -11,25 +11,25 @@
         <item quantity="other">%d が選択されました</item>
     </plurals>
     <!-- Home -->
-    <string name="history">歴史</string>
+    <string name="history">履歴</string>
     <string name="stats">統計</string>
     <string name="mood_and_genres">ムード &amp; ジャンル</string>
     <string name="mood_and_genres_supporting">感情、時代、エネルギーに合わせてプレイする</string>
     <string name="mood_and_genres_count">%d 件のピック</string>
     <string name="account">アカウント</string>
     <string name="quick_picks">クイックピック</string>
-    <string name="quick_picks_empty">曲を聴いて簡単なピックを作成します</string>
+    <string name="quick_picks_empty">曲を聴くとクイックピックが生成されます</string>
     <string name="speed_dial">短縮ダイヤル</string>
-    <string name="speed_dial_random">ランダム短縮ダイヤル曲を再生する</string>
+    <string name="speed_dial_random">ランダムに短縮ダイヤルの曲を再生する</string>
     <string name="forgotten_favorites">忘れてしまったお気に入り</string>
-    <string name="keep_listening">聞き続けてください</string>
+    <string name="keep_listening">聴き続ける</string>
     <string name="your_youtube_playlists">YouTube プレイリスト</string>
-    <string name="similar_to">に似ている</string>
-    <string name="new_release_albums">新しいリリースのアルバム</string>
+    <string name="similar_to">似ているかも</string>
+    <string name="new_release_albums">新着アルバム</string>
     <string name="select_playlist_to_sync">同期するプレイリストを選択</string>
-    <string name="integration">統合</string>
-    <string name="integrations">統合</string>
-    <string name="internal_subcategory_settings">内部の &amp; サブカテゴリ設定</string>
+    <string name="integration">連携</string>
+    <string name="integrations">連携</string>
+    <string name="internal_subcategory_settings">内部とサブカテゴリ設定</string>
     <string name="search_try_different">別の検索語を試してください</string>
     <!-- History -->
     <string name="today">今日</string>
@@ -44,8 +44,8 @@
     <string name="search">検索</string>
     <string name="search_yt_music">YouTube ミュージックを検索…</string>
     <string name="search_library">ライブラリを検索…</string>
-    <string name="filter_library">図書館</string>
-    <string name="filter_liked">気に入った</string>
+    <string name="filter_library">ライブラリ</string>
+    <string name="filter_liked">高評価</string>
     <string name="filter_downloaded">ダウンロード済み</string>
     <string name="filter_downloaded_full">ダウンロード済み (フル)</string>
     <string name="filter_all">すべて</string>
@@ -86,7 +86,7 @@
     <string name="details">詳細</string>
     <string name="edit">編集</string>
     <string name="start_radio">ラジオを開始する</string>
-    <string name="play">遊ぶ</string>
+    <string name="play">再生</string>
     <string name="play_next">次にプレイする</string>
     <string name="add_to_queue">キューに追加</string>
     <string name="add_to_library">ライブラリに追加</string>
@@ -118,8 +118,8 @@
     <string name="together_host_left_session">ホストが退席したセッション</string>
     <string name="together_kick">キック</string>
     <string name="together_ban">禁止</string>
-    <string name="together_kick_confirm">%1$s?をキックする</string>
-    <string name="together_ban_confirm">禁止 %1$s?</string>
+    <string name="together_kick_confirm">%1$sをキックする?</string>
+    <string name="together_ban_confirm">%1$sを排除する?</string>
     <string name="together_requesting_song_change">ホストに曲の変更をリクエストしています\u2026</string>
     <string name="together_song_change_failed">ソングチェンジは適用されません。もう一度試してください。</string>
     <string name="remove_from_history">履歴から削除</string>
@@ -141,7 +141,7 @@
     <string name="sort_by_song_count">曲数</string>
     <string name="sort_by_length">長さ</string>
     <string name="sort_by_play_time">プレイ時間</string>
-    <string name="sort_by_most_played">最もプレイされた</string>
+    <string name="sort_by_most_played">再生回数</string>
     <string name="sort_by_custom">カスタムオーダー</string>
     <string name="sort_order_ascending">昇順</string>
     <string name="sort_order_descending">降順</string>
@@ -510,7 +510,7 @@
     <string name="storage_tracked_storage">%s がデバイス上で追跡されました</string>
     <string name="storage_summary_supporting">ダウンロード、再生、アートワークのキャッシュはライブで更新されます。</string>
     <string name="storage_automation_title">自動化</string>
-    <string name="storage_limit_format">Limit: %s</string>
+    <string name="storage_limit_format">制限: %s</string>
     <string name="storage_downloads_detail">削除するまでオフラインで利用できます。</string>
     <string name="storage_cache_disabled_detail">キャッシュはオフになり、自動的にクリアされます。</string>
     <string name="storage_cache_unlimited_detail">サイズ制限は適用されません。</string>
@@ -555,8 +555,7 @@
     <string name="restore_success">バックアップが正常に復元されました</string>
     <string name="restore_failed">バックアップの復元に失敗しました</string>
     <string name="discord_integration">Discordの統合</string>
-    <string name="discord_information">ArchiveTune uses the KizzyRPC library to set your Discord account\'s status. This involves using the Discord Gateway connection, which may be considered a violation of Discord\'s TOS. However, there are no known cases of user accounts being suspended for this reason. Use at your own risk.
-ArchiveTune will only extract your token, and everything else is stored locally.</string>
+    <string name="discord_information">ArchiveTuneはDiscordのステータスを設定するためKizzyRPCライブラリを使用します。これにはDiscord Gatewayへの接続が含まれますが、Discordの利用規約違反とみなされる可能性があります。ただし、これを理由としたユーザーアカウントの停止事例は報告されていません。ご利用は自己責任でお願いします。ArchiveTuneはトークンを取得するのみで、それ以外のデータはすべてローカルに保存されます。</string>
     <string name="options">オプション</string>
     <string name="preview">プレビュー</string>
     <string name="enable_discord_rpc">リッチ プレゼンスを有効にする</string>
@@ -687,7 +686,7 @@ ArchiveTune will only extract your token, and everything else is stored locally.
     <string name="playback_state_ended">終了しました</string>
     <string name="playback_state_unknown">不明</string>
     <string name="share_logs">ログを共有する</string>
-    <string name="about">について</string>
+    <string name="about">概要</string>
     <string name="open_youtube_music">YouTube ミュージックを開く</string>
     <string name="app_version">アプリのバージョン</string>
     <string name="new_version_available">新しいバージョンが利用可能になりました</string>
@@ -697,7 +696,7 @@ ArchiveTune will only extract your token, and everything else is stored locally.
     <string name="updates_subtitle_stable">安定版リリースとリリースノート</string>
     <string name="updates_subtitle_nightly">夜間のビルドと最近の開発コミット</string>
     <string name="current_version">現在のバージョン</string>
-    <string name="latest_version_format">Latest: %s</string>
+    <string name="latest_version_format">最新版: %s</string>
     <string name="updates_status_checking">最新リリースの確認</string>
     <string name="updates_status_current">利用可能な最新リリースを使用しています</string>
     <string name="notification_settings">お知らせ</string>
@@ -724,7 +723,6 @@ ArchiveTune will only extract your token, and everything else is stored locally.
     <string name="update_notification_title">利用可能なアップデート</string>
     <string name="update_notification_text">ArchiveTune %s が利用可能になりました</string>
     <string name="download">ダウンロード</string>
-
     <string name="permissions_title">ArchiveTune が最適に動作するようにします</string>
     <string name="permissions_subtitle">音楽を確実に再生および管理するために、いくつかの権限を使用します。これらはシステム設定でいつでも変更できます。</string>
     <string name="permission_storage_title">ストレージアクセス</string>
@@ -744,7 +742,6 @@ ArchiveTune will only extract your token, and everything else is stored locally.
     <string name="playlist_suggestion_source_title">プレイリストのタイトル</string>
     <string name="playlist_suggestion_source_content">プレイリストの内容</string>
     <string name="playlist_suggestion_source_both">プレイリストのタイトルと内容</string>
-
     <string name="music_together">アーカイブ一緒に音楽をチューニング</string>
     <string name="together_display_name">表示名</string>
     <string name="together_display_name_placeholder">あなたの名前</string>
@@ -789,9 +786,8 @@ ArchiveTune will only extract your token, and everything else is stored locally.
     <string name="join">参加する</string>
     <string name="joined">参加しました</string>
     <string name="loading">読み込み中</string>
-    <string name="connecting">Connecting…</string>
+    <string name="connecting">接続中…</string>
     <string name="copy_link">リンクをコピー</string>
-
     <string name="together_host_section">ホスト</string>
     <string name="together_join_section">参加する</string>
     <string name="together_status">ステータス</string>
@@ -800,7 +796,6 @@ ArchiveTune will only extract your token, and everything else is stored locally.
     <string name="together_joining">セッションに参加する</string>
     <string name="together_connected">接続済み</string>
     <string name="together_error_state">エラー</string>
-
     <string name="got_it">分かりました</string>
     <string name="together_dont_show_again">これを二度と表示しないでください</string>
     <string name="together_welcome_title">ArchiveTune Music Together へようこそ</string>
@@ -811,7 +806,6 @@ ArchiveTune will only extract your token, and everything else is stored locally.
     <string name="together_welcome_join_body">共有リンクを開くか、コードを入力して「参加」をタップします。キューと再生はホストに従います。</string>
     <string name="together_welcome_permissions_title">許可と安全性</string>
     <string name="together_welcome_permissions_body">ホストは、ゲストが曲を追加できるか、再生を制御できるか、または参加に承認を必要とするかを決定できます。</string>
-
     <string name="po_token_generation">POトークンの生成</string>
     <string name="po_token_generation_subtitle">Web クライアント PO トークンの生成と管理</string>
     <string name="web_client_po_token">WebクライアントPOトークン</string>
@@ -825,7 +819,7 @@ ArchiveTune will only extract your token, and everything else is stored locally.
     <string name="use_visitor_data">訪問者データの使用</string>
     <string name="use_visitor_data_desc">訪問者データをトークン生成に使用します。 Cookie を無効にする必要があります。</string>
     <string name="cookies_must_be_disabled">訪問者データを使用するには Cookie を無効にする必要があります</string>
-    <string name="regenerate">Re-generate</string>
+    <string name="regenerate">再生成</string>
     <string name="regenerate_token">トークンを再生成する</string>
     <string name="regenerate_desc">すべてのトークンを更新する</string>
     <string name="source_url">ソースURL</string>
@@ -841,4 +835,53 @@ ArchiveTune will only extract your token, and everything else is stored locally.
     <string name="po_token_account_notice_body">PO トークンを生成する前に、ArchiveTune 内で YouTube Music にすでに使用しているのと同じ Google アカウントでここにサインインします。</string>
     <string name="po_token_account_notice_same_account">この WebView が別のアカウントを使用している場合、生成されたトークンは正しく機能しません。</string>
     <string name="po_token_account_notice_mismatch">一致するアカウントを使用してサインイン フローを完了し、youtube.com/account を開いてそのページからトークンを生成します。</string>
+    <string name="removed_song_from_queue">キューから\"%s\"を削除</string>
+    <string name="removed_n_songs_from_queue">キューから%d曲を削除</string>
+    <string name="aod_mode">常時表示モード</string>
+    <string name="aod_mode_exit">常時表示を終了</string>
+    <string name="lyrics_word_sync">単語同期</string>
+    <string name="error_malformed_stream">ソース形式が不正です</string>
+    <string name="internet">インターネット</string>
+    <string name="internet_warning_title">セキュリティ&amp;利用上の注意</string>
+    <string name="internet_warning_doh">DNS over HTTPSは、あなたの国でYouTubeがブロックされている場合にのみ機能します。YouTubeがあなたの地域を積極的にブロックしている場合は、プロキシやVPNの利用をご検討ください。</string>
+    <string name="internet_warning_proxy">安全であると確信できるプロキシのみ設定してください。無料のプロキシは便利ですが、必ずしも安全とは限りません。あなたのセキュリティに関して我々は一切の責任を負いかねます。</string>
+    <string name="dns_over_https">DNS over HTTPS</string>
+    <string name="dns_over_https_desc">ホスト名の解決に DNS over HTTPS (DoH) を使用する</string>
+    <string name="dns_provider">DNSプロバイダ</string>
+    <string name="dns_custom_url">カスタム DNS DoH URL</string>
+    <string name="proxy_host">プロキシホスト (IP)</string>
+    <string name="proxy_port">プロキシポート</string>
+    <string name="proxy_auth">プロキシ認証(任意)</string>
+    <string name="proxy_username">ユーザ名</string>
+    <string name="proxy_password">パスワード</string>
+    <string name="test_proxy_connection">プロキシ接続のテスト</string>
+    <string name="testing_proxy_connection">プロキシ接続をテスト中…</string>
+    <string name="proxy_connection_success">プロキシ接続に成功しました！</string>
+    <string name="proxy_connection_failed">プロキシ接続に失敗: %s</string>
+    <string name="enable_unison_lyrics">Unison を有効にする</string>
+    <string name="enable_paxsenix_lyrics">Paxsenix を有効にする</string>
+    <string name="clear_lyrics_cache">歌詞のキャッシュをクリアする</string>
+    <string name="clear_lyrics_cache_confirm">歌詞のキャッシュをすべて削除してもよろしいですか？</string>
+    <string name="paxsenix_stats">Paxsenix API ステータス</string>
+    <string name="uptime">稼働時間</string>
+    <string name="total_requests">リクエスト総数</string>
+    <string name="success_rate">成功率</string>
+    <string name="providers">プロバイダー</string>
+    <string name="paxsenix_status_operational">運用中</string>
+    <string name="paxsenix_status_degraded">デグレード</string>
+    <string name="paxsenix_status_down">停止中</string>
+    <string name="paxsenix_stats_failed">APIステータスを読み込めません</string>
+    <string name="visit_website">Webサイトを見る</string>
+    <string name="recent_requests">最近のリクエスト</string>
+    <string name="display">表示</string>
+    <string name="romanization">ローマ字表記</string>
+    <string name="support_development_title">開発を支援する</string>
+    <string name="support_development_message">こんにちは！ArchiveTuneの開発者、Koiverseです。もしArchiveTuneが皆さんの日常の音楽ライフに欠かせない存在となっているなら、GitHubで寄付をしていただくか、プロジェクトにスターをつけていただくことで、このプロジェクトの継続的な発展を支えていただけます。アプリを支えてくださり、ありがとうございます。</string>
+    <string name="support_development_donate">寄付で開発を支援する</string>
+    <string name="support_development_star">GitHubでスターをつける</string>
+    <string name="later">また今度</string>
+    <string name="saved_accounts">アカウントを保存</string>
+    <string name="save_current_account">現在のアカウントを保存</string>
+    <string name="no_saved_accounts">保存されたアカウントはありません</string>
+    <string name="remove_account">アカウントを削除</string>
 </resources>
