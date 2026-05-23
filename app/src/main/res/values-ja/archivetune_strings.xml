@@ -2,7 +2,7 @@
 <resources>
     <string name="explore">探検する</string>
     <string name="music_recognition_tap_to_listen">タップして聞いてください</string>
-    <string name="music_recognition_listening">Listening…</string>
+    <string name="music_recognition_listening">認識中…</string>
     <string name="music_recognition_processing">Processing…</string>
     <string name="music_recognition_listen_again">もう一度聞いてください</string>
     <string name="music_recognition_no_match">一致するものが見つかりませんでした</string>
@@ -299,42 +299,33 @@
     <string name="share_summary">シェアの概要</string>
     <string name="no_listening_data">今年の聴取データはありません</string>
     <string name="played">遊んだ</string>
-
     <string name="custom_theme">カスタムテーマ</string>
     <string name="import_theme">テーマのインポート</string>
     <string name="export_theme">テーマのエクスポート</string>
-
     <string name="palette_custom">カスタム</string>
-
     <string name="theme_creator_title">テーマクリエーター</string>
     <string name="theme_creator_subtitle">カラーを調整し、結果をプレビューして、エクスポートまたはインポートします。</string>
-
     <string name="theme_meta_title">テーマの詳細</string>
     <string name="theme_name_optional">名前 (オプション)</string>
     <string name="theme_apply_button">テーマの適用</string>
-
     <string name="theme_applied">適用されたテーマ</string>
     <string name="theme_export_success">テーマがエクスポートされました</string>
     <string name="theme_export_failed">エクスポートに失敗しました</string>
     <string name="theme_import_success">インポートされたテーマ</string>
     <string name="theme_import_failed">インポートに失敗しました</string>
     <string name="theme_import_failed_title">テーマをインポートできません</string>
-
     <string name="theme_seed_colors">シードカラー</string>
     <string name="theme_seed_primary">プライマリー</string>
     <string name="theme_seed_secondary">二次</string>
     <string name="theme_seed_tertiary">三次</string>
     <string name="theme_seed_neutral">ニュートラル</string>
-
     <string name="theme_editor_title">%1$s 色</string>
     <string name="theme_editor_hex">16進数</string>
     <string name="theme_editor_hex_input">16 進値 (#RRGGBB または #AARRGGBB)</string>
     <string name="theme_presets_title">プリセット</string>
-
     <string name="theme_preview_trackline">プレミアム プレビュー カード</string>
     <string name="theme_preview_primary_action">主なアクション</string>
     <string name="theme_preview_secondary_action">二次アクション</string>
-
     <string name="copy">コピー</string>
     <string name="backup_in_progress">バックアップ中です</string>
     <string name="restore_in_progress">復元中です</string>
@@ -346,4 +337,88 @@
     <string name="restore_step_restoring_settings">設定を復元する</string>
     <string name="restore_step_restoring_file">%1$sを復元中</string>
     <string name="restore_step_restarting">アプリの再起動</string>
+    <string name="lyrics_line_blur">歌詞をぼかす</string>
+    <string name="card_and_list">カード &amp; リスト</string>
+    <string name="quick_picks_display_mode">Quick Picks 表示モード</string>
+    <string name="quick_picks_display_mode_card">カード</string>
+    <string name="quick_picks_display_mode_list">リスト</string>
+    <string name="force_sync_on_switch_account">切り替えるアカウントと強制的に同期</string>
+    <string name="force_sync_on_switch_account_desc">アカウントを切り替えた後、選択したアカウントのプレイリスト、お気に入りの曲、アーティスト、アルバムを再同期します</string>
+    <string name="monthly_listeners">月間リスナー</string>
+    <string name="new_releases">最新リリース</string>
+    <string name="total_releases">合計リリース</string>
+    <string name="singles">シングル</string>
+    <string name="ep">EP</string>
+    <string name="no_releases_found">リリースが見つかりません</string>
+    <string name="settings_appearance_subtitle">テーマ、レイアウト、および外観</string>
+    <string name="settings_playback_title">再生</string>
+    <string name="settings_playback_subtitle">オーディオビヘイビア、クロスフェード、およびバックグラウンド再生</string>
+    <string name="settings_behavior_title">ビヘイビア</string>
+    <string name="settings_behavior_subtitle">履歴、デフォルト設定、およびプライバシーに関する動作</string>
+    <string name="settings_integration_subtitle">Discord、Last.fm、およびListenBrainz</string>
+    <string name="settings_backup_restore_subtitle">アプリ個人データのエクスポートと復元</string>
+    <string name="settings_developer_options_title">開発者設定</string>
+    <string name="settings_developer_options_subtitle">実験的機能とデバッグ</string>
+    <string name="settings_lyrics_subtitle">歌詞提供サービス、プリロード、および翻訳</string>
+    <string name="settings_content_subtitle">言語、国、提案設定について</string>
+    <string name="settings_internet_subtitle">プロキシ、DNS、およびネットワーク再生動作</string>
+    <string name="settings_po_token_subtitle">再生用の検証と訪問者データ</string>
+    <string name="settings_storage_subtitle">キャッシュ、ダウンロード、オフラインストレージ</string>
+    <string name="settings_updates_subtitle">バージョン、リリースノート、および更新チャネル</string>
+    <string name="settings_about_subtitle">アプリの概要、ライセンス、および貢献者</string>
+    <string name="settings_account_subtitle">ログインしてアカウントの同期を管理</string>
+    <string name="stats_favourite_artist">あなたのお気に入りアーティスト</string>
+    <string name="stats_favourite_song">あなたのお気に入り楽曲</string>
+    <string name="stats_total_time_listened">総再生時間</string>
+    <string name="stats_total_plays">総再生数</string>
+    <string name="stats_unique_songs">楽曲数</string>
+    <string name="stats_unique_artists">アーティスト数</string>
+    <string name="stats_unique_albums">アルバム数</string>
+    <string name="stats_listening_by_day">日別再生数</string>
+    <string name="stats_listening_by_hour">時間別再生数</string>
+    <string name="stats_peak_hour">最もアクティブな時間:%s</string>
+    <string name="day_sun">日</string>
+    <string name="day_mon">月</string>
+    <string name="day_tue">火</string>
+    <string name="day_wed">水</string>
+    <string name="day_thu">木</string>
+    <string name="day_fri">金</string>
+    <string name="day_sat">土</string>
+    <string name="backup_options_title">何をバックアップに含めますか？</string>
+    <string name="restore_options_title">何を復元しますか？</string>
+    <string name="backup_category_library">ライブラリデータ</string>
+    <string name="backup_category_library_desc">プレイリスト、楽曲、履歴とアーティスト</string>
+    <string name="backup_category_settings">アプリの設定</string>
+    <string name="backup_category_settings_desc">外観、再生と設定</string>
+    <string name="backup_category_account">アカウント情報</string>
+    <string name="backup_category_account_desc">YouTube, Last.fm, Discordとプロキシ認証情報</string>
+    <string name="login_success">ログインに成功しました</string>
+    <string name="ai_integration">AI連携</string>
+    <string name="ai_integration_desc">AI翻訳とパーソナライズされた自動化を設定します。</string>
+    <string name="ai_provider_settings">プロバイダー</string>
+    <string name="ai_provider">AI プロバイダー</string>
+    <string name="ai_provider_desc">AI サービスを選択してください。</string>
+    <string name="ai_provider_none">なし (無効)</string>
+    <string name="ai_custom_endpoint">カスタムエンドポイント</string>
+    <string name="ai_api_key">API キー</string>
+    <string name="ai_api_key_missing">AI機能を実行する前に必要です。</string>
+    <string name="ai_api_key_configured">設定済み</string>
+    <string name="ai_test_api">APIテスト</string>
+    <string name="ai_api_testing">接続を確認中…</string>
+    <string name="ai_api_status_unknown">未テスト</string>
+    <string name="ai_api_status_success">API 準備完了</string>
+    <string name="ai_api_status_failed">API処理失敗。設定を更新してから、もう一度お試しください。</string>
+    <string name="ai_model">モデル</string>
+    <string name="ai_model_fetch_hint">更新をタップして、利用可能なモデルを読み込む</string>
+    <string name="ai_model_api_key_required">モデルを読み込むにはAPIキーが必要です</string>
+    <string name="ai_model_not_selected">未選択</string>
+    <string name="ai_model_loading">利用可能なモデルを取得中…</string>
+    <string name="ai_model_fetch_failed">利用可能なモデルを取得できませんでした</string>
+    <string name="ai_fetch_models">モデルを取得</string>
+    <string name="ai_translation">AI翻訳</string>
+    <string name="ai_translation_target">翻訳対象</string>
+    <string name="ai_api_connected">API接続済み</string>
+    <string name="ai_api_test_failed">APIテストに失敗</string>
+    <string name="ai_translation_menu">AI翻訳</string>
+    <string name="ai_translating_lyrics">歌詞の翻訳…</string>
 </resources>
