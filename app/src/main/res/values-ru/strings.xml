@@ -106,7 +106,7 @@
     <string name="mime_type">Тип MIME</string>
     <string name="codecs">Кодеки</string>
     <string name="bitrate">Битрейт</string>
-    <string name="sample_rate">Частота дискретизации</string>
+    <string name="sample_rate">Частот дискретизации</string>
     <string name="loudness">Громкость</string>
     <string name="volume">Уровень громкости</string>
     <string name="file_size">Размер файла</string>
@@ -543,7 +543,7 @@
     <string name="show_small_image">Показывать маленькое изображение</string>
     <string name="description_show_small_image">Когда включено, маленькое круглое изображение будет показываться в предпросмотре Rich Presence и отправлено в Discord если возможно</string>
     <string name="logout_confirm_title">Подтвердить выход</string>
-    <string name="logout_confirm_message">Вы уверены что хотите выйти с аккаунта Discord?</string>
+    <string name="logout_confirm_message">Вы уверены что хотите выйти с аккаунта Discord?.</string>
     <string name="logout_confirm_yes">Выйти</string>
     <string name="logout_confirm_no">Отменить</string>
     <string name="experiment_settings">Экспериментальные настройки</string>
@@ -640,7 +640,7 @@
     <string name="allow">Разрешить</string>
     <string name="you_might_like">Вам может понравиться</string>
     <string name="refresh_suggestions">Обновить предложения</string>
-    <string name="music_together">ArchiveTune Music Together</string>
+    <string name="music_together">ArchiveTune Музыка вместе</string>
     <string name="together_display_name">Отображаемое имя</string>
     <string name="together_display_name_placeholder">Ваше имя</string>
     <string name="together_port">Порт сессии</string>
